@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Talk to Infitrax about your software, back-office, or IT product project. We respond within one business day.">
+    <title>Contact — Infitrax</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav class="nav">
+    <a href="index.html" class="nav__logo">
+        <span class="nav__logo-mark"></span>
+        Infitrax
+    </a>
+    <ul class="nav__links">
+        <li><a href="index.html">Work</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html" class="is-active">Contact</a></li>
+        <li><a href="contact.html" class="nav__cta">Start a project →</a></li>
+    </ul>
+    <button class="nav__toggle" aria-label="Menu">☰</button>
+</nav>
+
+<header class="page-header">
+    <div class="shape shape--grid"></div>
+    <div class="page-header__shape"></div>
+    <div class="page-header__shape-b"></div>
+    <div class="page-header__inner">
+        <div class="page-header__crumb"><span>/</span> Contact</div>
+        <h1 class="page-header__title">Let's <em>talk</em> specifics.</h1>
+    </div>
+</header>
+
+<section class="section">
+    <div class="container">
+        <div class="contact-grid">
+            <div class="contact-info">
+                <span class="eyebrow">Reach the studio</span>
+                <h3>We reply within <em>one business day.</em></h3>
+                <p>Tell us what you're trying to build. Rough scope is fine — we'll come back with questions, an honest assessment, and a timeline. No discovery deck, no fishing exercise.</p>
+
+                <div class="contact-blocks">
+                    <div class="contact-block">
+                        <div class="contact-block__label">New business</div>
+                        <div class="contact-block__value">projects@infitrax.com</div>
+                    </div>
+                    <div class="contact-block">
+                        <div class="contact-block__label">Studio hours</div>
+                        <div class="contact-block__value">Mon–Fri · 09:00–18:00 CET</div>
+                    </div>
+                    <div class="contact-block">
+                        <div class="contact-block__label">Headquarters</div>
+                        <div class="contact-block__value">Infitrax Studio · Remote-first</div>
+                    </div>
+                </div>
+            </div>
+
+            <form class="contact-form" id="contact-form">
+                <div class="contact-form__fields">
+                    <h4>Start a project.</h4>
+                    <div class="field">
+                        <label for="name">Your name</label>
+                        <input id="name" type="text" required>
+                    </div>
+                    <div class="field">
+                        <label for="email">Work email</label>
+                        <input id="email" type="email" required>
+                    </div>
+                    <div class="field">
+                        <label for="company">Company</label>
+                        <input id="company" type="text">
+                    </div>
+                    <div class="field">
+                        <label for="type">What can we help with?</label>
+                        <select id="type">
+                            <option>Custom software development</option>
+                            <option>Back-office system rebuild</option>
+                            <option>IT product design</option>
+                            <option>Cloud architecture / DevOps</option>
+                            <option>Data platform</option>
+                            <option>Technical advisory / fractional CTO</option>
+                            <option>Something else</option>
+                        </select>
+                    </div>
+                    <div class="field">
+                        <label for="message">Tell us what you're building</label>
+                        <textarea id="message" rows="4" required></textarea>
+                    </div>
+                    <button type="submit" class="btn">Send the brief <span class="btn__arrow">→</span></button>
+                </div>
+                <div class="contact-form__success" aria-hidden="true">
+                    <div class="contact-form__success-mark">✓</div>
+                    <h4>Message received.</h4>
+                    <p>Thanks for the brief — we'll be in touch within one business day.</p>
+                </div>
+            </form>
+
+            <script>
+                (function () {
+                    var form = document.getElementById('contact-form');
+                    if (!form) return;
+                    form.addEventListener('submit', function (e) {
+                        e.preventDefault();
+                        form.classList.add('is-sent');
+                    });
+                })();
+            </script>
+        </div>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="container">
+        <div class="footer__top">
+            <div class="footer__brand">
+                <h3>Build with <em>Infitrax.</em></h3>
+                <p>Engineered software and back-office systems for operators who've outgrown the shelf.</p>
+            </div>
+            <div class="footer__col">
+                <h4>Studio</h4>
+                <ul>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="index.html#services">Services</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer__col">
+                <h4>Reach</h4>
+                <ul>
+                    <li><a href="mailto:projects@infitrax.com">projects@infitrax.com</a></li>
+                    <li><a href="contact.html">Start a project</a></li>
+                </ul>
+            </div>
+            <div class="footer__col">
+                <h4>Legal</h4>
+                <ul>
+                    <li><a href="privacy.html">Privacy Policy</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer__bottom">
+            <span>© 2023 Infitrax. All rights reserved.</span>
+            <span>Made with intention.</span>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>
